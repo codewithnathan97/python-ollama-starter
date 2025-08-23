@@ -1,5 +1,7 @@
 Accompanying code for the video "Run AI Models Locally for FREE (Ollama in 10 Minutes)"
 
+https://youtu.be/B9bLjIWY-3U
+
 Install the packages with pip:
 
 ```
