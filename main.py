@@ -13,7 +13,8 @@ def call_ollama(prompt: str):
     }
 
     # Send request
-    with requests.post(url, json=payload, stream=True) as r:
+    with requests.post(url, json=payload, stream=True, timeout=60) as r:
+        r.raise_for_status()
         if r.status_code != 200:
             print(f"Error: {r.status_code}")
             print(r.text)
